@@ -1,5 +1,5 @@
 **From Spotify:**
-"items": {
+`"items": {
   "collaborative": boolean,
   "external_urls": {
     "spotify": string
@@ -33,10 +33,10 @@
   },
   "type": string",
   "uri": string
-}
+}`
 
 **To Frontend:**
-[
+`[
   {
     "playlistId": string,
     "playlistName": string,
@@ -46,4 +46,4 @@
     "tracks": number,
     "imageUri": string,
   },
-]
+]`
