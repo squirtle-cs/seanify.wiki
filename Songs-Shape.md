@@ -45,7 +45,7 @@
         "type": string,
         "uri": string"
       },
-      "video_thumbail": {},
+      "video_thumbnail": {},
     }
   ]
 }`
@@ -60,5 +60,6 @@
     "artistUrl": string,
     "albumName": number,
     "albumUrl": string,
+    "imageUrl": string,
   },
 ]`
