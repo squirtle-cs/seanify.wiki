@@ -53,12 +53,12 @@
 **To Frontend:**
 `[
   {
-    "playlistId": string,
-    "playlistName": string,
-    "playlistUri": string,
-    "ownerName": string,
-    "ownerUri": string,
-    "tracks": number,
-    "imageUri": string,
+    "songId": string,
+    "songName": string,
+    "songUrl": string,
+    "artistName": string,
+    "artistUrl": string,
+    "albumName": number,
+    "albumUrl": string,
   },
 ]`
