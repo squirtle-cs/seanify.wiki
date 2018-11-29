@@ -1,49 +1,38 @@
 **From Spotify:**
 `"items": {
-  "collaborative": boolean,
-  "external_urls": {
-    "spotify": string
+  "kind": string,
+  "etag": string,
+  "id": {
+    "kind": string,
+    "videoId": string
   },
-  "href": string,
-  "id": string,
-  "images": [
-    {
-      "height": null,
-      "url": string,
-      "width": null,
-    },
-  ],
-  "name": string,
-  "owner": {
-      "display_name": string,
-      "external_urls": {
-        "spotify": string,
+  "snippet": {
+    "publishedAt": string,
+    "channelId": string,
+    "title": string,
+    "description": string,
+    "thumbnails": {
+      "default": {},
+      "medium": {},
+      "high": {
+        "url": string,
+        "width": number
+        "height": number
       },
-    "href": string,
-    "id": string,
-    "type": string,
-    "uri": string,
+    },
+    "channelTitle": string,
+    "liveBroadcastContent": string,
   },
-  "primary_color": null,
-  "public": boolean,
-  "snapshot_id": string,
-  "tracks": {
-    "href": string,
-    "total": number,
-  },
-  "type": string",
-  "uri": string
 }`
 
 **To Frontend:**
 `[
   {
-    "playlistId": string,
-    "playlistName": string,
-    "playlistUri": string,
-    "ownerName": string,
-    "ownerUri": string,
-    "tracks": number,
+    "videoId": string,
+    "videoName": string,
+    "videoUri": string,
+    "channelName": string,
+    "channelUrl": string,
     "imageUri": string,
   },
 ]`
